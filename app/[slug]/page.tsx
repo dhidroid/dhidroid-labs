@@ -47,7 +47,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       )}
       {p.text && !faqItems && <div className="legal">{p.text.map(([h, b]) => <section key={h}><h2>{h}</h2><p>{b}</p></section>)}</div>}
       {!p.legal && (
-        <div className="wrap"><div className="band"><div><h3>Have a real-world problem in mind?</h3><p>Let’s explore whether a small, carefully designed solution could help.</p></div><Link className="btn ink" href="/contact">Start a project</Link></div></div>
+        <div className="wrap"><div className="band"><div><h3>Have a product question?</h3><p>Bring the problem you are trying to solve and leave with a clearer next step.</p></div><Link className="btn ink" href="/contact">Book a free 30-min call</Link></div></div>
       )}
     </main>
   );

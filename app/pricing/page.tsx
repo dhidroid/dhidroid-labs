@@ -23,7 +23,7 @@ const plans = [
       "Technology recommendation",
       "Written discovery report",
     ],
-    cta: "Book discovery",
+    cta: "Book a free 30-min call",
     href: "/contact",
     highlight: false,
   },
@@ -41,7 +41,7 @@ const plans = [
       "Deployment and documentation",
       "30-day post-launch support",
     ],
-    cta: "Start a project",
+    cta: "Book a free 30-min call",
     href: "/contact",
     highlight: true,
   },
@@ -58,7 +58,7 @@ const plans = [
       "AI and automation pilots",
       "Monthly progress reports",
     ],
-    cta: "Discuss retainer",
+    cta: "Book a free 30-min call",
     href: "/contact",
     highlight: false,
   },
@@ -181,7 +181,7 @@ export default function Pricing() {
             <h3>Not sure which plan fits?</h3>
             <p>Describe your project and we'll recommend the right starting point, honestly.</p>
           </div>
-          <Link className="btn ink" href="/contact">Talk to us</Link>
+          <Link className="btn ink" href="/contact">Book a free 30-min call</Link>
         </div>
       </div>
     </main>

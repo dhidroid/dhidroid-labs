@@ -14,9 +14,9 @@ const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["nor
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Dhidroid Labs | Web, Mobile & AI Product Engineering",
+  title: "React Native and Next.js apps for founders | Dhidroid Labs",
   description:
-    "Dhidroid Labs is an independent product engineering studio in Chennai, India. We build thoughtful web apps, React Native mobile products and practical AI automation for founders and growing businesses.",
+    "Engineer-led product engineering for React Native apps, Next.js platforms and practical AI workflows. Plan, build and launch with one accountable engineer.",
   keywords: [
     "web development",
     "mobile app development",
@@ -38,18 +38,20 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "Dhidroid Labs",
-    title: "Dhidroid Labs | Web, Mobile & AI Product Engineering",
+    title: "React Native and Next.js apps for founders | Dhidroid Labs",
     description:
-      "Independent product engineering studio building web apps, React Native mobile products and AI automation for founders and growing businesses.",
+      "Product engineering for React Native apps, Next.js platforms and practical AI workflows, from first scope through launch.",
     url: siteUrl,
     locale: "en_IN",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "React Native and Next.js apps for founders — Dhidroid Labs" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dhidroid Labs | Web, Mobile & AI Product Engineering",
+    title: "React Native and Next.js apps for founders | Dhidroid Labs",
     description:
-      "Independent product engineering studio building web apps, React Native mobile products and AI automation for founders and growing businesses.",
+      "Product engineering for React Native apps, Next.js platforms and practical AI workflows, from first scope through launch.",
     creator: "@dhidroid",
+    images: ["/opengraph-image"],
   },
 };
 

@@ -1,0 +1,6 @@
+.text-rotate { display: inline-flex; position: relative; vertical-align: bottom; }
+.text-rotate-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.text-rotate-window { display: inline-flex; overflow: hidden; min-height: 1.12em; padding-bottom: .06em; }
+.text-rotate-word { display: inline-block; white-space: nowrap; }
+.text-rotate-highlight { padding: 0 .16em .04em; color: var(--paper); border-radius: 2px; }
+@media (prefers-reduced-motion: reduce) { .text-rotate * { transition-duration: 0ms !important; animation-duration: 0ms !important; } }

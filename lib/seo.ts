@@ -17,7 +17,7 @@ export async function pageMetadata(path: string, details: PageDetails, entry?: S
   const home = path === "/" ? settings?.defaults : undefined;
   const title = override?.title?.trim() || entry?.title?.trim() || home?.title?.trim() || details.title;
   const description = override?.description?.trim() || entry?.description?.trim() || home?.description?.trim() || excerpt(details.description);
-  const image = override?.image || entry?.image || details.image || settings?.defaults?.image;
+  const image = override?.image || entry?.image || details.image || settings?.defaults?.image || "/opengraph-image";
   const url = new URL(path, siteUrl).href;
   const publishedTime = details.publishedTime;
 

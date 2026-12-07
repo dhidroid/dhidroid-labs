@@ -54,7 +54,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           {project.results && <section><h2>Results</h2><MarkdownBody value={project.results} /></section>}
           {project.gallery?.map((image, index) => <CmsImage key={`${image.url}-${index}`} image={image} />)}
           <div className="row">
-            {project.link && /^https?:\/\//i.test(project.link) && <a href={project.link} className="btn line">Visit project</a>}
+            {project.link && /^https?:\/\//i.test(project.link) && <a href={project.link} className="btn line">View live project</a>}
             {project.github && /^https?:\/\//i.test(project.github) && <a href={project.github} className="btn line">View source code</a>}
           </div>
         </div>

@@ -88,8 +88,8 @@ export default function Contact() {
       <main className="sub" id="top">
         {/* Page header */}
         <header className="sh">
-          <h1>Let's build something useful.</h1>
-          <p>Tell us what you're trying to solve. We'll help you find the clearest path forward — whether that's a discovery call, a small prototype or a full engagement.</p>
+          <h1>Book a free 30-min call.</h1>
+          <p>Bring the product question, workflow or technical challenge you are working through. We’ll talk about your goals, likely scope and a sensible next step. There is no commitment to proceed.</p>
         </header>
 
         {/* Ways to connect */}
@@ -158,7 +158,7 @@ export default function Contact() {
 
           {/* ── Book a call ── */}
           <section className="cnt-book">
-            <h2 className="cnt-h">Book a 30-minute call</h2>
+            <h2 className="cnt-h">A focused first conversation</h2>
             <p className="cnt-book-p">Jump on a free discovery call. We'll listen to what you're building, ask a few useful questions, and tell you honestly whether and how we can help.</p>
             <button
               className="btn ink cnt-cal-btn"

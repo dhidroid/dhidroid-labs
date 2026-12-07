@@ -84,7 +84,7 @@ export default function Engineering() {
         <div className="chart scroll"><FolderTree data={repo} label="Reference repository folder structure" /></div>
       </Blk>
 
-      <div className="wrap"><div className="band"><div><h3>Want this setup for your product?</h3><p>Tell us the stack and the stage, and we’ll scope what fits.</p></div><Link className="btn ink" href="/contact">Start a project</Link></div></div>
+      <div className="wrap"><div className="band"><div><h3>Need a dependable delivery setup?</h3><p>Bring your product stage and stack; we’ll identify a practical path.</p></div><Link className="btn ink" href="/contact">Book a free 30-min call</Link></div></div>
     </main>
   );
 }
