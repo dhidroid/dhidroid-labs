@@ -3,9 +3,11 @@
     "name": "dhidroid-labs",
     "main": ".open-next/worker.js",
     "workers_dev": false,
-    "routes": [{ "pattern": "dhidroidlabs.com", "custom_domain": true }],
     "compatibility_date": "2026-11-23",
-    "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+    "compatibility_flags": [
+        "nodejs_compat",
+        "global_fetch_strictly_public"
+    ],
     "assets": {
         "directory": ".open-next/assets",
         "binding": "ASSETS",
