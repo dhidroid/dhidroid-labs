@@ -2,7 +2,7 @@ import { Dev } from "./dev";
 import { Marquee } from "./marquee";
 import { clients, reviews, type Client, type Review } from "./data";
 import { queryPublished } from "../lib/sanity";
-import type { Testimonial } from "@/components/ui/testimonials-13";
+import Testimonials, { type Testimonial } from "@/components/ui/testimonials-13";
 import { CinematicLogoCloud } from "@/components/ui/cinematic-logo-cloud";
 
 // Sample entries (sample: true) show only in development, so no placeholder names reach production.
@@ -52,26 +52,18 @@ export function Clients({ entries }: { entries: Client[] }) {
 export function Reviews({ entries }: { entries: (Review | Testimonial)[] }) {
   const list = entries.filter((entry) => !live || !entry.sample);
   if (!list.length) return null;
+  const items: Testimonial[] = list.map((entry) => ({
+    id: "id" in entry ? entry.id : `${entry.name}-${entry.quote}`,
+    name: entry.name,
+    quote: entry.quote,
+    role: "role" in entry ? entry.role : undefined,
+    company: "company" in entry ? entry.company : undefined,
+    avatar: "avatar" in entry ? entry.avatar : undefined,
+    logo: "logo" in entry ? entry.logo : undefined,
+    href: "href" in entry ? entry.href : undefined,
+    sample: entry.sample,
+  }));
   return (
-    <section className="wrap">
-      <h2>What clients say</h2>
-      <div className="rev">
-        {list.map((entry) => {
-          const id = "id" in entry ? entry.id : entry.name + entry.quote;
-          const role = "role" in entry ? entry.role : undefined;
-          return (
-            <figure className="c" key={id}>
-              <blockquote>{entry.quote}</blockquote>
-              <figcaption>
-                {"avatar" in entry && typeof entry.avatar === "string" && entry.avatar.startsWith("https://") && <img src={entry.avatar} alt="" width={48} height={48} style={{ width: 48, height: 48, borderRadius: "50%", objectFit: "cover", verticalAlign: "middle", marginRight: 12 }} />}
-                <b>{entry.name}</b>
-                {role}
-                {entry.sample && <em> sample</em>}
-              </figcaption>
-            </figure>
-          );
-        })}
-      </div>
-    </section>
+    <Testimonials items={items} />
   );
 }
