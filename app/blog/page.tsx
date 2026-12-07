@@ -32,7 +32,7 @@ export default async function Blog() {
           </Link>
         ))}
       </div>
-      <Cta h="Want notes like these by email?" p="Join the newsletter for new articles and experiments from the lab." />
+      <Cta h="Planning a product build?" p="Bring your product idea or engineering challenge and we’ll help map a useful next step." />
     </main>
   );
 }

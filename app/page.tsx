@@ -29,8 +29,8 @@ const steps = [
 
 export function generateMetadata() {
   return pageMetadata("/", {
-    title: "Dhidroid Labs | Web, Mobile & AI Product Engineering",
-    description: "Dhidroid Labs builds thoughtful web apps, React Native mobile products and practical AI automation for founders and growing businesses.",
+    title: "React Native and Next.js apps for founders | Dhidroid Labs",
+    description: "Engineer-led product engineering for React Native apps, Next.js platforms and practical AI workflows. Plan, build and launch with one accountable engineer.",
   });
 }
 
@@ -42,10 +42,10 @@ export default async function Home() {
         <HeroArt />
         <div className="hero-in">
           <small className="eb">Independent product engineering studio</small>
-          <h1>Build something useful.<br /><span>Build it well.</span></h1>
-          <p>A promising idea needs more than code. Dhidroid Labs helps founders and teams plan, build and improve web platforms, mobile apps and AI-powered tools that solve real problems.</p>
+          <h1>React Native and Next.js apps<br /><span>for founders.</span></h1>
+          <p>Dhidroid Labs helps founders turn product ideas into dependable mobile apps, web platforms and practical AI workflows. Work directly with the engineer shaping the product, from first scope to launch.</p>
           <div className="row">
-            <Link className="btn ink" href="/contact">Start a project</Link>
+            <Link className="btn ink" href="/contact">Book a free 30-min call</Link>
             <Link className="btn line" href="/projects">Explore our work</Link>
           </div>
         </div>
@@ -56,14 +56,24 @@ export default async function Home() {
 
       <section className="trust">
         <TechMarquee />
-        <p>Founder-led. Built around clear communication, practical scope and responsible engineering. Capabilities and timelines are confirmed per engagement.</p>
+        <p>Engineer-led. Built around clear communication, practical scope and responsible engineering. Capabilities and timelines are confirmed per engagement.</p>
+      </section>
+
+      <section className="wrap" aria-labelledby="founder-heading">
+        <div className="c" style={{ display: "flex", alignItems: "center", gap: 24, maxWidth: 860, margin: "0 auto" }}>
+          <img src="/dev-dhidroid-github.jpg" alt="DhineshKumar Thirupathi, founder of Dhidroid Labs" width={120} height={120} style={{ width: 120, height: 120, flex: "0 0 120px", objectFit: "cover", borderRadius: "50%" }} />
+          <div>
+            <small className="tag">Product engineering, led by an experienced engineer</small>
+            <h2 id="founder-heading" style={{ textAlign: "left", margin: "8px 0" }}>Meet DhineshKumar</h2>
+            <p style={{ margin: 0 }}>Lead Software Engineer, Chennai, India. I build React Native apps, Next.js products, APIs and practical AI workflows with founders who value clear decisions, steady communication and a maintainable handover.</p>
+          </div>
+        </div>
       </section>
 
       <section className="wrap" id="hub" aria-labelledby="work">
-        <h2 id="work">Inside the Dhidroid Labs</h2>
+        <h2 id="work">Selected product work</h2>
         <p className="portfolio-intro">
-          Dhidroid Labs is a founder-led, one-person studio. Explore selected work and prototypes
-          across mobile apps, web platforms and everyday business workflows.
+          A mix of independent prototypes and product explorations. Each case study explains the problem, the approach and what the work demonstrates; prototype outcomes are clearly distinguished from client results.
         </p>
         <div className="cards portfolio-projects">
           {projects.slice(0, 5).map((project) => (
@@ -113,7 +123,7 @@ export default async function Home() {
         <h2>Your idea doesn’t need<br /><span>a perfect brief.</span></h2>
         <p>Tell us what you’re trying to solve. We’ll help identify the next useful step, whether that’s a discovery conversation, a small prototype or a product review.</p>
         <div className="row" style={{ justifyContent: "center" }}>
-          <Link className="btn paper" href="/contact">Discuss a project</Link>
+          <Link className="btn paper" href="/contact">Book a free 30-min call</Link>
           <Link className="btn glass" href="/faq">Ask a technical question</Link>
         </div>
       </section>

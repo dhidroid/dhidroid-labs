@@ -17,8 +17,8 @@ export default async function Projects() {
   return (
     <main className="sub">
       <header className="sh">
-        <h1>Projects and experiments.</h1>
-        <p>Explore selected work and independent prototypes. Each project describes the problem and what was built or explored.</p>
+        <h1>Product work, explained.</h1>
+        <p>See the problem each project addresses, the approach taken and what the work demonstrates. These examples include independent prototypes; they are not presented as client deployments or measured business results.</p>
       </header>
       <div className="cards">
         {projects.map((p) => (

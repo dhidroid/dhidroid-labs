@@ -4,9 +4,9 @@ test("homepage links to the project enquiry page", async ({ page }) => {
   await page.goto("/");
 
   await expect(
-    page.getByRole("heading", { name: /build something useful/i })
+    page.getByRole("heading", { name: /react native and next\.js apps for founders/i })
   ).toBeVisible();
-  await page.getByRole("link", { name: "Start a project" }).click();
+  await page.getByRole("link", { name: "Book a free 30-min call" }).first().click();
   await expect(page).toHaveURL(/\/contact$/);
   await expect(
     page.getByRole("heading", { name: "Send a project brief" })

@@ -47,7 +47,7 @@ export default async function DeveloperDetailPage({ params }: { params: Promise<
             <li><Ico n="globe" /> Remote worldwide</li>
           </ul>
           <div className={styles.actions}>
-            <Link href="/contact" className="btn ink">Discuss a project</Link>
+            <Link href="/contact" className="btn ink">Book a free 30-min call</Link>
             <a href={`https://github.com/${dev.github}`} className="btn line" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href={dev.linkedin} className="btn line" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href={dev.portfolio} className="btn line" target="_blank" rel="noopener noreferrer">Personal portfolio</a>
@@ -101,7 +101,7 @@ export default async function DeveloperDetailPage({ params }: { params: Promise<
         </ul>
       </section>
 
-      <section className={styles.section} id="experience">
+      {/* <section className={styles.section} id="experience">
         <h2>Experience</h2>
         <ol className={styles.timeline}>
           {dev.journey.map((item) => (
@@ -115,7 +115,7 @@ export default async function DeveloperDetailPage({ params }: { params: Promise<
             </li>
           ))}
         </ol>
-      </section>
+      </section> */}
 
       <section className={styles.section} id="projects">
         <h2>Selected prototypes</h2>

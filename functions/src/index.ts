@@ -72,7 +72,7 @@ function isAllowedOrigin(origin: string | undefined): boolean {
   try {
     const url = new URL(origin);
     if (url.hostname === "localhost" || url.hostname === "127.0.0.1") return true;
-    if (url.hostname === "dhidroid-labs.dhidroid.workers.dev") return true;
+    if (url.hostname === "dhidroidlabs.com") return true;
     if (
       url.hostname.endsWith(".workers.dev") ||
       url.hostname.endsWith(".web.app") ||

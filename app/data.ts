@@ -8,21 +8,21 @@ const IND = " Independent prototype, not a Dhidroid Labs client engagement.";
 
 export const pages: Record<string, Pg> = {
   about: {
-    name: "About", title: "Technology should make the important things easier.", intro: "Dhidroid Labs is an independent software engineering studio in Chennai, India, building thoughtful web and mobile products and practical AI automation. You work directly with the engineer shaping the technical decisions, with clear trade-offs, fewer handoffs and feedback grounded in your users’ needs.",
+    name: "About", title: "Software that makes work easier to do.", intro: "Dhidroid Labs is an independent product engineering studio in Chennai, India. Lead Software Engineer DhineshKumar Thirupathi works directly with founders and product teams to plan and build React Native apps, Next.js platforms and practical AI workflows, with clear scope, regular demos and maintainable handover.",
     cards: [
       { icon: "bulb", title: "Useful by design", body: "We solve the actual problem, not the loudest trend." },
       { icon: "compass", title: "Clarity before code", body: "We explain trade-offs and agree on priorities first." },
       { icon: "file", title: "Ownership matters", body: "We build for maintainability and handover." },
       { icon: "shield", title: "Responsible engineering", body: "Privacy, security and accessibility are part of the discussion from day one." },
       { icon: "pen", title: "Craft with restraint", body: "Good software does not need needless complexity." },
-      { icon: "user", title: "The person behind the lab", body: "DhineshKumar Thirupathi, Founder and Software Engineer, focused on React Native, TypeScript, web platforms, APIs and applied AI.", href: LI },
+      { icon: "user", title: "The engineer behind the lab", body: "DhineshKumar Thirupathi, Lead Software Engineer, focused on React Native, TypeScript, web platforms, APIs and applied AI.", href: LI },
     ]
   },
   services: {
-    name: "Services", title: "Practical engineering for the product you need.", intro: "Every project has different constraints. We start with your users, systems and goals, then choose the services needed. You don’t need to commit to a large platform if a focused first release will do.",
+    name: "Services", title: "React Native, Next.js and AI product engineering.", intro: "From a first product release to a focused improvement of an existing system, Dhidroid Labs helps founders make sound technical decisions and ship software their teams can own.",
     cards: [
       { icon: "code", title: "Web application development", body: "Dashboards, customer portals, internal tools and modern SaaS products.", stack: ["react", "typescript", "nextjs"] },
-      { icon: "mobile", title: "Mobile application development", body: "Cross-platform Android and iOS products built with React Native.", stack: ["react", "typescript"] },
+      { icon: "mobile", title: "React Native apps", body: "Cross-platform Android and iOS products, from early product flows through release and handover.", stack: ["react", "typescript"] },
       { icon: "gears", title: "AI and workflow automation", body: "Searchable documents and repeatable tasks, without adding AI where simple rules work better.", stack: ["python"] },
       { icon: "rocket", title: "MVP and product discovery", body: "Move from idea to a small, testable product without an unnecessary feature list." },
       { icon: "server", title: "Backend, APIs and integrations", body: "The secure application logic and system connections behind a good interface.", stack: ["python", "postgresql"] },
@@ -66,9 +66,9 @@ export const pages: Record<string, Pg> = {
     ]
   },
   developers: {
-    name: "Developers", title: "Meet the developer behind the lab.", intro: "Dhidroid Labs is a one-person studio, so you work directly with the engineer who builds your product. Specialists join a project only when it needs them.",
+    name: "Developers", title: "Meet DhineshKumar, software engineer.", intro: "Dhidroid Labs is an independent software studio. You work directly with Lead Software Engineer DhineshKumar Thirupathi on product scope, technical decisions and delivery. Specialists join when a project needs them.",
     cards: [
-      { icon: "user", title: "DhineshKumar Thirupathi", body: "Founder and Software Engineer. React Native, TypeScript, web platforms, APIs and applied AI. Based in Chennai.", stack: ["react", "typescript", "nextjs", "nodejs", "python", "postgresql"], href: LI },
+      { icon: "user", title: "DhineshKumar Thirupathi", body: "Lead Software Engineer. React Native, TypeScript, web platforms, APIs and applied AI. Based in Chennai.", stack: ["react", "typescript", "nextjs", "nodejs", "python", "postgresql"], href: LI },
       { icon: "handshake", title: "Specialist collaborators", body: "Designers, QA and domain experts join a project when it needs them, and are named with their permission." },
       { icon: "users", title: "Want to collaborate?", body: "Developer or designer interested in working on projects together? Get in touch.", href: "/contact" },
     ]
@@ -112,8 +112,8 @@ export const pages: Record<string, Pg> = {
     ]
   },
   privacy: {
-    name: "Privacy", title: "Privacy policy", intro: "Draft pending legal review. This summary describes the website’s current forms and optional analytics.", legal: true,
-    text: [["What we collect", "Details you send directly through the contact or newsletter forms. When Firebase Analytics is configured, Google Analytics may also collect page views, session activity, and browser or device information. Form contents and email addresses are not sent to Analytics."], ["How we use it", "Form details are used to reply to you and manage newsletter subscriptions. Analytics helps us understand aggregate site usage and successful sign-ups or enquiries. We do not sell personal data."], ["Sharing", "Form processing and analytics use the providers described above, including Firebase and Google when analytics is enabled."], ["Your choices", "Analytics is disabled until the site’s public Firebase configuration is provided. You can manage data and advertising settings through Google’s available controls. Ask us about information submitted through the forms using the contact page."]]
+    name: "Privacy", title: "Privacy policy", intro: "This summary describes information submitted through the contact form and optional website analytics.", legal: true,
+    text: [["What we collect", "Information you send through the project enquiry form. If Firebase Analytics is configured, Google Analytics may also collect page views, session activity and browser or device information. Form contents and email addresses are not sent to Analytics."], ["How we use it", "Enquiry details are used to respond to your request. Analytics helps us understand aggregate site usage and successful enquiries. We do not sell personal data."], ["Sharing", "Form processing and analytics use the providers described above, including Firebase and Google when analytics is enabled."], ["Your choices", "You can ask about information submitted through the forms using the contact page. Analytics settings can be managed through Google’s available controls."]]
   },
   terms: {
     name: "Terms", title: "Terms of service", intro: "Draft pending legal review. It is not legal advice.", legal: true,
@@ -172,11 +172,11 @@ export const posts: Post[] = [
 ];
 
 export type Client = { name: string; sample?: boolean };
-export type Review = { quote: string; name: string; role: string; sample?: boolean };
+export type Review = { quote: string; name: string; role: string; avatar?: string; sample?: boolean };
 
 
 export const clients: Client[] = ["Kamal Coco Products"].map((name) => ({ name, sample: false }));
 
 export const reviews: Review[] = [{
-  quote: "Dhidroid understood our brand vision and brought Kalai Coco Products to life through a professional, user-friendly website. The attention to detail, technical expertise, and commitment to quality made the development experience seamless. We truly appreciate the dedication and support throughout our digital journey.", name: "Kalai Coco Products", role: "Founder & CEO", sample: false
+  quote: "Dhidroid understood our brand vision and brought Kamal Coco Products to life through a professional, user-friendly website. The attention to detail, technical expertise, and commitment to quality made the development experience seamless. We truly appreciate the dedication and support throughout our digital journey.", name: "Kamal Coco Products", role: "Founder & CEO", sample: false
 }];

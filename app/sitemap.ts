@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [projects, posts] = await Promise.all([getProjects(), getPosts()]);
-  const publicPages = ["", "blog", "projects", "pricing", "engineering", "newsletter", ...Object.keys(pages)];
+  const publicPages = ["", "blog", "projects", "pricing", "engineering", ...Object.keys(pages).filter((slug) => slug !== "newsletter")];
   const entries = (section: string, list: { slug: string; updatedAt?: string; date?: string }[]) => list.map((item) => {
     const date = item.updatedAt ?? item.date;
     return {

@@ -1,15 +1,16 @@
 "use client";
 
-import { Children, useEffect, useRef, useState, type ReactNode } from "react";
+import { Children, useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 
 type MarqueeProps = {
   children: ReactNode;
   label: string;
   className?: string;
   scrollOnOverflow?: boolean;
+  duration?: number;
 };
 
-export function Marquee({ children, label, className, scrollOnOverflow = false }: MarqueeProps) {
+export function Marquee({ children, label, className, scrollOnOverflow = false, duration }: MarqueeProps) {
   const viewport = useRef<HTMLDivElement>(null);
   const track = useRef<HTMLDivElement>(null);
   const [overflowing, setOverflowing] = useState(false);
@@ -40,6 +41,7 @@ export function Marquee({ children, label, className, scrollOnOverflow = false }
       aria-label={label}
       data-scrolling={scrollOnOverflow && scrolling ? true : undefined}
       tabIndex={scrollOnOverflow && overflowing ? 0 : undefined}
+      style={duration ? { "--mq-duration": `${duration}s` } as CSSProperties : undefined}
     >
       <div ref={track} className="mq-t">{children}</div>
       {(!scrollOnOverflow || scrolling) && <div className="mq-t" aria-hidden="true" inert>{children}</div>}

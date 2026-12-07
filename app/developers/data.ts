@@ -23,19 +23,19 @@ export type DeveloperProfile = {
 
 export const developers: DeveloperProfile[] = [
   {
-    slug: "dhineshkumar",
+    slug: "dhidroid-DhineshKumar-Thirupathi",
     name: "DhineshKumar Thirupathi",
-    title: "Founder & Lead Software Engineer",
+    title: "Software Engineer",
     role: "Full-Stack & Mobile Engineer",
     tagline: "React Native, TypeScript Web Platforms, APIs & Practical AI Automation",
     image: "/dev-dhidroid-github.jpg",
     location: "Chennai, India (IST / UTC+5:30)",
-    experienceYears: "5+ years",
+    experienceYears: "4+ years",
     github: "dhidroid",
     linkedin: "https://linkedin.com/in/dhidroid-rndev",
     portfolio: "https://dhidroid.vercel.app",
-    email: "dhidroid@gmail.com",
-    bio: "Founder and engineer at Dhidroid Labs. Dedicated to designing and building reliable web platforms, cross-platform React Native apps, and practical AI workflow automations that solve genuine business problems.",
+    email: "dhinesh4668@gmail.com",
+    bio: "software engineer. Dedicated to designing and building reliable web platforms, cross-platform React Native apps, and practical AI workflow automations that solve genuine business problems.",
     about: [
       "I partner with founders, early-stage startups, and product teams to translate product requirements into clean, testable, and maintainable software.",
       "Rather than chasing transient trends, I focus on system reliability, type safety, crisp user interactions, and clear ownership handovers.",
@@ -70,7 +70,7 @@ export const developers: DeveloperProfile[] = [
     journey: [
       {
         period: "2024 – Present",
-        role: "Founder & Lead Engineer",
+        role: "Lead Engineer",
         org: "Dhidroid Labs",
         summary: "Providing end-to-end product engineering, MVP discovery, and technical consultation for founders worldwide."
       },

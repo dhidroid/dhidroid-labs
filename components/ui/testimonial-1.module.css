@@ -1,0 +1,36 @@
+.card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(220px, .8fr);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--card);
+}
+.copy { min-width: 0; padding: clamp(22px, 4vw, 44px); }
+.eyebrow { display: flex; align-items: center; gap: 9px; color: var(--mute); font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.eyebrow span { width: 7px; height: 7px; background: var(--meadow); }
+.quoteMark { width: 30px; height: 30px; margin-top: 28px; color: var(--meadow); stroke-width: 1.5; }
+.quote { margin-top: 10px; color: var(--ink); font-family: var(--serif); font-size: clamp(22px, 3vw, 34px); line-height: 1.26; letter-spacing: -.02em; }
+.author { display: flex; align-items: center; gap: 12px; margin-top: 28px; }
+.avatar { width: 44px !important; height: 44px !important; border: 1px solid var(--line); border-radius: 2px !important; }
+.avatarFallback { color: var(--ink); font-size: 13px; font-weight: 700; }
+.byline { display: flex; min-width: 0; flex-direction: column; gap: 2px; font-size: 13px; }
+.byline strong { color: var(--ink); font-weight: 650; }
+.byline span { color: var(--mute); }
+.companyLogo { max-width: 120px; max-height: 34px; margin-left: auto; object-fit: contain; }
+.stats { display: grid; align-content: center; grid-template-columns: 1fr 1fr; border-left: 1px solid var(--line); background: color-mix(in srgb, var(--paper) 70%, var(--card)); }
+.stat { display: flex; min-height: 132px; flex-direction: column; justify-content: center; padding: 18px; }
+.stat:nth-child(even) { border-left: 1px solid var(--line); }
+.stat:nth-child(n + 3) { border-top: 1px solid var(--line); }
+.stat img { width: 42px; height: 24px; margin-bottom: 10px; object-fit: contain; object-position: left; }
+.statValue { display: flex; align-items: center; gap: 6px; color: var(--ink); font-size: clamp(22px, 3vw, 30px); }
+.statValue svg { width: 16px; height: 16px; color: var(--meadow); }
+.stat > span { margin-top: 4px; color: var(--mute); font-size: 12px; }
+@media (max-width: 720px) {
+  .card { grid-template-columns: 1fr; }
+  .stats { border-top: 1px solid var(--line); border-left: 0; }
+  .stat { min-height: 110px; }
+}
+@media (max-width: 420px) {
+  .stat { padding: 13px; }
+}

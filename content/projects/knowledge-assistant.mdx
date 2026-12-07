@@ -1,7 +1,7 @@
 ---
 title: "Document Knowledge Assistant"
 type: "Retrieval concept"
-summary: "Answers from your documents, with sources and access rules."
+summary: "A document assistant prototype that grounds answers in cited passages and filters retrieval by access."
 problem: "Teams lose time searching documents, and a confident answer without a source cannot be checked."
 stack: ["python"]
 icon: book
@@ -41,3 +41,7 @@ When the answer is not in the available documents, the system says so — clearl
 ## Boundaries
 
 This is an independent prototype built with Python. It uses no real organisational data. The access control layer is a demonstration of the architecture, not a production implementation. Performance on real document volumes was not tested.
+
+## Outcome
+
+The prototype documents a source-grounded retrieval flow, access-aware filtering and a clear response when the documents do not contain an answer. It has not been evaluated against a production knowledge base.
