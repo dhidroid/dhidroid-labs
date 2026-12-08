@@ -94,7 +94,7 @@ export function Subscribe({
         disabled={!endpoint || loading}
       />
       <button className="btn ink" type="submit" disabled={!endpoint || loading}>
-        {loading ? "Please wait…" : "Subscribe"}
+        {loading ? "Please wait…" : endpoint ? "Subscribe" : "Opening soon"}
       </button>
       {message && <p role={error ? "alert" : "status"}>{message}</p>}
     </form>

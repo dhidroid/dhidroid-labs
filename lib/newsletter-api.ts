@@ -14,7 +14,7 @@ export function getNewsletterApiEndpoint(): string | undefined {
     return endpoint;
   }
 
-  // Fall back to the bundled API route — works in both dev and production
-  // (Cloudflare Workers via @opennextjs/cloudflare serves Next.js API routes).
-  return "/api/newsletter";
+  // Keep signup disabled until a provider endpoint is configured. A relative
+  // route is not available in static exports and must be configured explicitly.
+  return undefined;
 }
